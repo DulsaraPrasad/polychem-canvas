@@ -1,8 +1,10 @@
 # ⚛️ PolyChem Canvas — Interactive Macromolecular Synthesis & Reaction Lab
 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/)
+[![Live App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://polychem-canvas.streamlit.app/)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+
+**Live Interactive Lab:** [https://polychem-canvas.streamlit.app/](https://polychem-canvas.streamlit.app/)
 
 **PolyChem Canvas** is a tactile, browser-based molecular physics and polymer chemistry sandbox built with **Python, Streamlit, HTML5 Canvas, and the Web Audio API**. Styled like an interactive archival laboratory monograph, it allows students, chemists, and materials engineers to inject real monomers, manipulate chains directly on screen, and observe both **Chain-Growth Radical Addition** and **Step-Growth Condensation Polymerization** in real time.
 
